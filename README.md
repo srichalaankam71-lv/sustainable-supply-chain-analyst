@@ -26,13 +26,23 @@ The system utilizes specialized AI agents to analyze sustainability metrics, gen
 
 
 agentic-ai
+
 multi-agent-systems
+
 artificial-intelligence
+
 sustainability
+
 supply-chain
+
 tavily
+
 llm
+
 ai-agents
+
 ethical-ai
+
 green-ai
+
 python

@@ -34,9 +34,6 @@ The system utilizes specialized AI agents to analyze sustainability metrics, gen
 - tavily
 - llm
 - ai-agents
-
-ethical-ai
-
-green-ai
-
-python
+- ethical-ai
+- green-ai
+- python

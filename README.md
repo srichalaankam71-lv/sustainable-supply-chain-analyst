@@ -24,22 +24,16 @@ The system utilizes specialized AI agents to analyze sustainability metrics, gen
 - Data Analytics
 - Multi-Agent Systems
 
+## Topics
 
-agentic-ai
-
-multi-agent-systems
-
-artificial-intelligence
-
-sustainability
-
-supply-chain
-
-tavily
-
-llm
-
-ai-agents
+- agentic-ai
+- multi-agent-systems
+- artificial-intelligence
+- sustainability
+- supply-chain
+- tavily
+- llm
+- ai-agents
 
 ethical-ai
 
